@@ -31,10 +31,11 @@ The project includes tests for various scenarios:
 1. Clone the repository:
 ```bash
 git clone https://github.com/pedrohk/maximalRectangle.git
+```
 
-Run tests
+### Run tests: 
 mvn test
 
-Requirements
-Java 8 or higher
-Maven 3.6 or higher
+### Requirements
+Java 8 or higher \
+Maven 3.6 or higher 
